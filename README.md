@@ -64,7 +64,6 @@ Employee predictions must be used **strictly for supportive retention initiative
 ```text
 ├── README.md                              # Executive summary & project overview
 ├── salifort_motors_analysis.ipynb         # Full EDA, modeling, and evaluation notebook
-└── images/
-    ├── hours_vs_satisfaction.png          # Key EDA scatterplot
-    └── model_evaluation.png               # Confusion matrix & top 10 feature importances
+├── hours_vs_satisfaction.png              # Key EDA scatterplot
+└── model_evaluation.png                   # Confusion matrix & top 10 feature importances
 ```
