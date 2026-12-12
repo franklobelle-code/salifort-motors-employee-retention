@@ -59,12 +59,11 @@ Employee predictions must be used **strictly for supportive retention initiative
 ---
 
 ## Tech Stack & Repository Structure
-* **Tools:** Python (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, `xgboost`), Jupyter Notebook.
+- **Tools:** Python (`pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, `xgboost`, `pickle`), Jupyter Notebook.
 
 ```text
 ├── README.md                              # Executive summary & project overview
-├── reports/
-│   └── salifort_motors_capstone.pdf       # Full analysis & code report
+├── salifort_motors_analysis.ipynb         # Full EDA, modeling, and evaluation notebook
 └── images/
     ├── hours_vs_satisfaction.png          # Key EDA scatterplot
     └── model_evaluation.png               # Confusion matrix & top 10 feature importances
