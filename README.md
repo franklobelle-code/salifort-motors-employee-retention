@@ -25,8 +25,8 @@ Employee attrition at Salifort Motors is strongly non-linear and clusters into t
 * **Underutilization / Disengagement:** Employees with only **2 projects** and **130–160 monthly hours** also leave at elevated rates, pointing to disengagement or involuntary termination.
 * **Salary vs. Department:** Lower-salary employees leave at noticeably higher rates than high-salary staff, while department and work accidents have minimal predictive impact.
 
-![Monthly Hours vs Satisfaction Level](images/hours_vs_satisfaction.png)
-![Confusion Matrix and Feature Importance](images/model_evaluation.png)
+![Monthly Hours vs Satisfaction Level](hours_vs_satisfaction.png)
+![Confusion Matrix and Feature Importance](model_evaluation.png)
 
 ---
 
